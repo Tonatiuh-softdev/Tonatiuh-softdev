@@ -13,6 +13,8 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=php" height="60" alt="php logo"  />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="git logo"  />
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql logo"  />
@@ -44,6 +46,23 @@
   <img src="https://streak-stats.demolab.com?user=Tonatiuh-softdev&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
  
 </div>
+
+###
+
+<h1 align="center">📂 Projects 📂</h1>
+
+  <a href="https://github.com/Tonatiuh-softdev/NEXORA">
+    <img src="https://github-readme-stats-sigma-amber-37.vercel.app/api/pin/?username=Tonatiuh-softdev&repo=NEXORA&theme=tokyonight&v=2" alt="NEXORA Repo Card" />
+  </a>
+
+
+
+
+
+
+
+
+
 
 
 
