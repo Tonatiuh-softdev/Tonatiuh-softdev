@@ -7,7 +7,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=BD93F9&center=true&vCenter=true&width=560&lines=Hey!+What's+up%3F+%F0%9F%91%8B;Desarrollo+Android+con+Kotlin;Backend+%C2%B7+Bases+de+datos+%C2%B7+Cloud;Proyectos+IoT+con+ESP32;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 </p>
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Tonatiuh-softdev&label=Visitas&color=BD93F9&style=flat-square" alt="Visitas al perfil" />
+</p>
 
 <!-- ===================== SOBRE MÍ ===================== -->
 ## 🧑‍💻 Sobre mí
@@ -54,7 +56,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tonatiuh-softdev&theme=dracula&hide_border=true&area=true&radius=10&custom_title=Actividad%20de%20contribuciones" width="100%" salt="Gráfica de actividad" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tonatiuh-softdev&theme=dracula&hide_border=true&area=true&radius=10&custom_title=Actividad%20de%20contribuciones" width="100%" alt="Gráfica de actividad" />
 </p>
 
 <!-- ===================== REDES SOCIALES ===================== -->
@@ -62,15 +64,14 @@
 ## 🤝 Conecta conmigo
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjYiLz48cmVjdCB4PSIyLjQiIHk9IjguNiIgd2lkdGg9IjQuNCIgaGVpZ2h0PSIxMyIgcng9Ii40Ii8%2BPHBhdGggZD0iTTkuNiA4LjZoNC4ydjEuOWMuNy0xLjIgMi4yLTIuMiA0LjQtMi4yIDMuNiAwIDQuNCAyLjQgNC40IDUuNnY3LjdoLTQuNHYtNi44YzAtMS43LS4zLTMuMS0yLTMuMS0xLjggMC0yLjIgMS40LTIuMiAzLjF2Ni44SDkuNnoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-  <a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.instagram.com/TU_USUARIO"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="www.linkedin.com/in/roberto-tonatiuh-preciado-217b30442"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjYiLz48cmVjdCB4PSIyLjQiIHk9IjguNiIgd2lkdGg9IjQuNCIgaGVpZ2h0PSIxMyIgcng9Ii40Ii8%2BPHBhdGggZD0iTTkuNiA4LjZoNC4ydjEuOWMuNy0xLjIgMi4yLTIuMiA0LjQtMi4yIDMuNiAwIDQuNCAyLjQgNC40IDUuNnY3LjdoLTQuNHYtNi44YzAtMS43LS4zLTMuMS0yLTMuMS0xLjggMC0yLjIgMS40LTIuMiAzLjF2Ni44SDkuNnoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:rtonapreciado@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/_rob.tonx_?avpt=ZzI2cnRxdzZlemNn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://x.com/TU_USUARIO"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://discord.com/users/TU_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://TU_PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portafolio-BD93F9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://TU_PORTAFOLIO.com"><img src="https://img.shields.io/badge/Portafolio-BD93F9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" /></a>
 </p>
 
 <!-- ===================== PIE ===================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BD93F9,100:FF79C6&height=120&section=footer" width="100%" alt="Pie de página" />
-</p>s
+</p>
