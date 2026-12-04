@@ -7,9 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=BD93F9&center=true&vCenter=true&width=560&lines=Hey!+What's+up%3F+%F0%9F%91%8B;Desarrollo+Android+con+Kotlin;Backend+%C2%B7+Bases+de+datos+%C2%B7+Cloud;Proyectos+IoT+con+ESP32;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tonatiuh-softdev&label=Visitas&color=BD93F9&style=flat-square" alt="Visitas al perfil" />
-</p>
+
 
 <!-- ===================== SOBRE MÍ ===================== -->
 ## 🧑‍💻 Sobre mí
